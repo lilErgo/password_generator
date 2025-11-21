@@ -1,0 +1,4 @@
+[Ru]
+    Генератор паролей, первый генерит обычные пароли, второй супер сложные используя цифры верхние и нижние буквы и спец символы, которые можно ебрать используя поддсказку в информации о функции-методе класса, можно добавив в limiter(лимитер) убрать не нужные символ/символы(любые, даже буквы и цифры), играясь со строкой lenght(длинна пароля), можно уменьшать и увеличивать его длинну.
+[En]
+    Password generator, the first generates ordinary passwords, the second super complex using numbers, upper and lower letters and special characters that can be erased using a sub-phrase in the information about the class method function, you can add to the limiter to remove unnecessary characters (any, even letters and numbers), playing with the string length(password length), you can decrease and increase its length.    
